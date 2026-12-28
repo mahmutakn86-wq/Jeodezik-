@@ -1,0 +1,6 @@
+{
+  "name": "AKINCI Jeodezik Saha Izgarası",
+  "description": "WGS-84 ve UTM destekli teknik jeodezik saha ızgarası oluşturucu, canlı önizleme ve DAT/CSV/TXT/GRD/DXF/KML dışa aktarım aracı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
